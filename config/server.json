@@ -1,0 +1,15 @@
+{
+    "host": "0.0.0.0",
+    "port": 5555,
+    "max_clients": 50,
+    "key_rotation_interval_seconds": 3600,
+    "file_transfer_workers": 4,
+    "heartbeat_interval_seconds": 20,
+    "heartbeat_timeout_seconds": 10,
+    "blockchain_verify_interval_seconds": 60,
+    "blockchain_json_path": "data/blockchain_server.json",
+    "blockchain_db_path": "data/blockchain_server.db",
+    "log_file": "logs/server.log",
+    "log_level": "INFO",
+    "dashboard_port": 8503
+}

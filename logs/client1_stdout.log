@@ -1,0 +1,12 @@
+2026-03-21 09:05:11,948 aegiscrypt.client INFO AegisCrypt Client starting...
+liboqs-python faulthandler is disabled
+2026-03-21 09:05:11,999 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-21 09:05:12,018 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-21 09:05:12,023 blockchain.ledger INFO Loaded 46 blocks from data/blockchain_client.db
+2026-03-21 09:05:12,023 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-03-21 09:05:12,034 network.tunnel INFO Client: Received server init from 6666e5867586dcb7...
+2026-03-21 09:05:12,045 network.tunnel INFO Client: Handshake COMPLETE
+2026-03-21 09:05:13.003 Port 8502 is already in use
+2026-03-21 09:05:31,206 aegiscrypt.client INFO GUI Command: Sending message to 309f47dd
+2026-03-21 09:05:31,210 aegiscrypt.client INFO GUI Command: Sending file /Users/harsh/Developer/Github/Aegis-Crypt/data/presentation_demo.txt to 309f47dd
+2026-03-21 09:10:16,821 network.tunnel WARNING Connection to 6666e586 lost: Socket closed after 0/4 bytes

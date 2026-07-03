@@ -1,0 +1,18 @@
+{
+    "server_host": "127.0.0.1",
+    "server_port": 5555,
+    "username": "AegisClient_2",
+    "auto_accept_files": true,
+    "downloads_dir": "downloads_client2",
+    "file_transfer_workers": 4,
+    "key_rotation_interval_seconds": 3600,
+    "reconnect_max_attempts": 10,
+    "blockchain_json_path": "data/blockchain_client2.json",
+    "blockchain_db_path": "data/blockchain_client2.db",
+    "messages_db_path": "data/messages_client2.db",
+    "log_file": "logs/client2.log",
+    "log_level": "DEBUG",
+    "dashboard_port": 8504,
+    "state_sync_file": "data/client2_state.json",
+    "command_bridge_file": "data/client2_commands.json"
+}

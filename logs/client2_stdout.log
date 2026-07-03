@@ -1,0 +1,37 @@
+2026-03-21 09:05:12,943 aegiscrypt.client INFO AegisCrypt Client starting...
+liboqs-python faulthandler is disabled
+2026-03-21 09:05:12,993 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-21 09:05:13,007 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-21 09:05:13,013 blockchain.ledger INFO Loaded 46 blocks from data/blockchain_client2.db
+2026-03-21 09:05:13,013 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-03-21 09:05:13,020 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-03-21 09:05:13,020 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-03-21 09:05:13,021 network.tunnel INFO Client: Received server init from 6666e5867586dcb7...
+2026-03-21 09:05:13,021 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-03-21 09:05:13,021 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-03-21 09:05:13,021 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-03-21 09:05:13,022 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-03-21 09:05:13,022 crypto.kem DEBUG Decapsulated: ss=32b
+2026-03-21 09:05:13,024 network.tunnel DEBUG Client: Derived AES Key Hash: a274493879aaae7b...
+2026-03-21 09:05:13,024 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-03-21 09:05:13,025 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-03-21 09:05:13,025 network.tunnel INFO Client: Handshake COMPLETE
+2026-03-21 09:05:13,031 network.tunnel DEBUG Received packet type 13 from 6666e586
+2026-03-21 09:05:13,032 network.tunnel DEBUG Received packet type 9 from 6666e586
+2026-03-21 09:05:13.839 Port 8504 is already in use
+2026-03-21 09:05:31,193 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:05:51,200 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:06:11,204 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:06:31,207 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:06:51,216 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:07:11,217 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:07:31,220 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:07:51,222 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:08:11,225 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:08:31,228 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:08:51,227 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:09:11,227 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:09:31,227 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:09:51,234 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:10:11,236 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:10:16,821 network.tunnel WARNING Connection to 6666e586 lost: Socket closed after 0/4 bytes

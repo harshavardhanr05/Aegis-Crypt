@@ -1,0 +1,464 @@
+2026-02-20 15:25:00,724 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 15:25:00,812 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 15:25:00,829 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 15:25:00,834 aegiscrypt.server INFO Server Node ID: efd1e2511d664c08a0d602872e10c9a2fef1128afb30053b191d8856490049e9
+2026-02-20 15:25:00,844 blockchain.ledger INFO Genesis block created. Server node: efd1e2511d664c08...
+2026-02-20 15:25:00,844 aegiscrypt.server INFO Fresh blockchain initialized with genesis block.
+2026-02-20 15:25:00,846 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 15:25:00,849 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 15:25:00,852 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 15:25:05,894 network.tunnel INFO New connection from ('127.0.0.1', 60026)
+2026-02-20 15:25:05,899 network.tunnel INFO Server: Received client init from AegisCrypt User (7e0369e28ff783ef...)
+2026-02-20 15:25:05,904 network.tunnel INFO Server: Handshake COMPLETE for 7e0369e28ff783ef...
+2026-02-20 15:25:05,907 blockchain.ledger INFO Block 1 added: 7e0369e28ff783ef... type=CLIENT v=0
+2026-02-20 15:25:10,822 network.tunnel INFO New connection from ('127.0.0.1', 60055)
+2026-02-20 15:25:10,830 network.tunnel INFO Server: Received client init from AegisClient_2 (fc7c592520daff41...)
+2026-02-20 15:25:10,835 network.tunnel INFO Server: Handshake COMPLETE for fc7c592520daff41...
+2026-02-20 15:25:10,837 blockchain.ledger INFO Block 2 added: fc7c592520daff41... type=CLIENT v=0
+2026-02-20 15:25:54,439 aegiscrypt.server WARNING Admin Action: Kicking 7e0369e2 - Reason: Automated Kick Test
+2026-02-20 15:25:54,440 network.tunnel WARNING Connection to 7e0369e2 lost: [Errno 9] Bad file descriptor
+2026-02-20 15:31:22,795 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 15:31:22,869 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 15:31:22,893 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 15:31:22,912 aegiscrypt.server INFO Server Node ID: 946216a9e342f6d80c0ca2f13a0a352b5c815f02c7bfa4e7f106eea4d83de492
+2026-02-20 15:31:22,920 blockchain.ledger INFO Loaded 3 blocks from data/blockchain_server.db
+2026-02-20 15:31:22,920 aegiscrypt.server INFO Blockchain verified: Chain valid. 3 blocks verified.
+2026-02-20 15:31:22,922 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 15:31:22,923 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 15:31:22,931 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 15:31:33,483 network.tunnel INFO New connection from ('127.0.0.1', 60558)
+2026-02-20 15:31:33,491 network.tunnel INFO Server: Received client init from AegisCrypt User (e8057358f75f8c70...)
+2026-02-20 15:31:33,502 network.tunnel INFO Server: Handshake COMPLETE for e8057358f75f8c70...
+2026-02-20 15:31:33,508 blockchain.ledger INFO Block 3 added: e8057358f75f8c70... type=CLIENT v=0
+2026-02-20 15:31:40,379 network.tunnel INFO New connection from ('127.0.0.1', 60597)
+2026-02-20 15:31:40,391 network.tunnel INFO Server: Received client init from AegisClient_2 (d3175ecfb7bd0c26...)
+2026-02-20 15:31:40,396 network.tunnel INFO Server: Handshake COMPLETE for d3175ecfb7bd0c26...
+2026-02-20 15:31:40,403 blockchain.ledger INFO Block 4 added: d3175ecfb7bd0c26... type=CLIENT v=0
+2026-02-20 15:41:37,293 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 15:41:37,458 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 15:41:37,478 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 15:41:37,482 aegiscrypt.server INFO Server Node ID: 0ad87304a6f4cea4de7488a2d6450e03a47ea70e470997c4ebec856440038a2e
+2026-02-20 15:41:37,484 blockchain.ledger INFO Loaded 5 blocks from data/blockchain_server.db
+2026-02-20 15:41:37,484 aegiscrypt.server INFO Blockchain verified: Chain valid. 5 blocks verified.
+2026-02-20 15:41:37,486 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 15:41:37,486 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 15:41:37,499 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 15:41:42,563 network.tunnel INFO New connection from ('127.0.0.1', 60986)
+2026-02-20 15:41:42,570 network.tunnel INFO Server: Received client init from AegisCrypt User (f20809c3769437b0...)
+2026-02-20 15:41:42,580 network.tunnel INFO Server: Handshake COMPLETE for f20809c3769437b0...
+2026-02-20 15:41:42,585 blockchain.ledger INFO Block 5 added: f20809c3769437b0... type=CLIENT v=0
+2026-02-20 15:41:48,151 network.tunnel INFO New connection from ('127.0.0.1', 61027)
+2026-02-20 15:41:48,168 network.tunnel INFO Server: Received client init from AegisClient_2 (d3773cd97fdb3007...)
+2026-02-20 15:41:48,177 network.tunnel INFO Server: Handshake COMPLETE for d3773cd97fdb3007...
+2026-02-20 15:41:48,181 blockchain.ledger INFO Block 6 added: d3773cd97fdb3007... type=CLIENT v=0
+2026-02-20 15:43:37,482 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 15:43:37,726 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 15:43:37,760 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 15:43:37,766 aegiscrypt.server INFO Server Node ID: 7c4ae3cd71f6683bd3aea1314829d1ad9b25c711d0cb3d06a72de3db72e172c2
+2026-02-20 15:43:37,774 blockchain.ledger INFO Loaded 7 blocks from data/blockchain_server.db
+2026-02-20 15:43:37,774 aegiscrypt.server INFO Blockchain verified: Chain valid. 7 blocks verified.
+2026-02-20 15:43:37,776 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 15:43:37,776 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 15:43:37,792 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 15:43:39,463 network.tunnel INFO New connection from ('127.0.0.1', 61281)
+2026-02-20 15:43:39,477 network.tunnel INFO Server: Received client init from AegisCrypt User (e7a18ba88a19b548...)
+2026-02-20 15:43:39,491 network.tunnel INFO Server: Handshake COMPLETE for e7a18ba88a19b548...
+2026-02-20 15:43:39,495 blockchain.ledger INFO Block 7 added: e7a18ba88a19b548... type=CLIENT v=0
+2026-02-20 15:43:41,783 network.tunnel INFO New connection from ('127.0.0.1', 61307)
+2026-02-20 15:43:41,800 network.tunnel INFO Server: Received client init from AegisClient_2 (8438f6ea5cfaa883...)
+2026-02-20 15:43:41,810 network.tunnel INFO Server: Handshake COMPLETE for 8438f6ea5cfaa883...
+2026-02-20 15:43:41,816 blockchain.ledger INFO Block 8 added: 8438f6ea5cfaa883... type=CLIENT v=0
+2026-02-20 15:55:37,254 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 15:55:37,356 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 15:55:37,379 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 15:55:37,395 aegiscrypt.server INFO Server Node ID: 95dc010050a14a2fba614e3960c49bb78bccd3f969247c44fec1bf4f7dd17d15
+2026-02-20 15:55:37,401 blockchain.ledger INFO Loaded 9 blocks from data/blockchain_server.db
+2026-02-20 15:55:37,401 aegiscrypt.server INFO Blockchain verified: Chain valid. 9 blocks verified.
+2026-02-20 15:55:37,405 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 15:55:37,405 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 15:55:37,411 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 15:55:42,209 network.tunnel INFO New connection from ('127.0.0.1', 61988)
+2026-02-20 15:55:42,218 network.tunnel INFO Server: Received client init from AegisCrypt User (6cd294f21335ac30...)
+2026-02-20 15:55:42,224 network.tunnel INFO Server: Handshake COMPLETE for 6cd294f21335ac30...
+2026-02-20 15:55:42,228 blockchain.ledger INFO Block 9 added: 6cd294f21335ac30... type=CLIENT v=0
+2026-02-20 15:55:45,520 network.tunnel INFO New connection from ('127.0.0.1', 61993)
+2026-02-20 15:55:45,528 network.tunnel INFO Server: Received client init from AegisClient_2 (b50f35f503525747...)
+2026-02-20 15:55:45,532 network.tunnel INFO Server: Handshake COMPLETE for b50f35f503525747...
+2026-02-20 15:55:45,535 blockchain.ledger INFO Block 10 added: b50f35f503525747... type=CLIENT v=0
+2026-02-20 16:05:38,900 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 16:05:38,985 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 16:05:39,008 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 16:05:39,024 aegiscrypt.server INFO Server Node ID: 49caa507abbeae245b326862b786f5d6db7110c95bba77592d78605bb8088466
+2026-02-20 16:05:39,034 blockchain.ledger INFO Loaded 11 blocks from data/blockchain_server.db
+2026-02-20 16:05:39,034 aegiscrypt.server INFO Blockchain verified: Chain valid. 11 blocks verified.
+2026-02-20 16:05:39,036 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 16:05:39,036 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 16:05:39,043 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 16:05:44,044 network.tunnel INFO New connection from ('127.0.0.1', 62979)
+2026-02-20 16:05:44,056 network.tunnel INFO Server: Received client init from AegisCrypt User (01977b804a247386...)
+2026-02-20 16:05:44,065 network.tunnel INFO Server: Handshake COMPLETE for 01977b804a247386...
+2026-02-20 16:05:44,070 blockchain.ledger INFO Block 11 added: 01977b804a247386... type=CLIENT v=0
+2026-02-20 16:05:49,424 network.tunnel INFO New connection from ('127.0.0.1', 62997)
+2026-02-20 16:05:49,438 network.tunnel INFO Server: Received client init from AegisClient_2 (db9908dec03a7885...)
+2026-02-20 16:05:49,446 network.tunnel INFO Server: Handshake COMPLETE for db9908dec03a7885...
+2026-02-20 16:05:49,455 blockchain.ledger INFO Block 12 added: db9908dec03a7885... type=CLIENT v=0
+2026-02-20 16:11:36,838 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 16:11:36,954 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 16:11:36,978 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 16:11:36,982 aegiscrypt.server INFO Server Node ID: d141772d3a1ed0890163a390bda402b1bc2f19e33149b9dcc807fba4c81b4fd5
+2026-02-20 16:11:36,986 blockchain.ledger INFO Loaded 13 blocks from data/blockchain_server.db
+2026-02-20 16:11:36,986 aegiscrypt.server INFO Blockchain verified: Chain valid. 13 blocks verified.
+2026-02-20 16:11:36,988 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 16:11:36,988 network.tunnel ERROR Failed to bind to 0.0.0.0:5555: [Errno 48] Address already in use
+2026-02-20 16:11:36,999 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 16:11:54,860 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 16:11:54,927 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 16:11:54,944 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 16:11:54,947 aegiscrypt.server INFO Server Node ID: 293580c9950aa5d130f431803dd4068c5280451b3291a656410978443196dded
+2026-02-20 16:11:54,948 blockchain.ledger INFO Loaded 13 blocks from data/blockchain_server.db
+2026-02-20 16:11:54,949 aegiscrypt.server INFO Blockchain verified: Chain valid. 13 blocks verified.
+2026-02-20 16:11:54,950 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 16:11:54,950 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 16:11:54,956 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 16:11:59,405 network.tunnel INFO New connection from ('127.0.0.1', 63195)
+2026-02-20 16:11:59,415 network.tunnel INFO Server: Received client init from AegisCrypt User (0eac7192c3728f61...)
+2026-02-20 16:11:59,422 network.tunnel INFO Server: Handshake COMPLETE for 0eac7192c3728f61...
+2026-02-20 16:11:59,426 blockchain.ledger INFO Block 13 added: 0eac7192c3728f61... type=CLIENT v=0
+2026-02-20 16:12:02,299 network.tunnel INFO New connection from ('127.0.0.1', 63209)
+2026-02-20 16:12:02,305 network.tunnel INFO Server: Received client init from AegisClient_2 (7b7703295153ca68...)
+2026-02-20 16:12:02,309 network.tunnel INFO Server: Handshake COMPLETE for 7b7703295153ca68...
+2026-02-20 16:12:02,314 blockchain.ledger INFO Block 14 added: 7b7703295153ca68... type=CLIENT v=0
+2026-02-20 16:17:05,848 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 16:17:05,952 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 16:17:05,969 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 16:17:05,974 aegiscrypt.server INFO Server Node ID: 79a19da21709ea7fc0b2aa14ddb2174d0d9fc4538929a22b420624aa0133302e
+2026-02-20 16:17:05,977 blockchain.ledger INFO Loaded 15 blocks from data/blockchain_server.db
+2026-02-20 16:17:05,977 aegiscrypt.server INFO Blockchain verified: Chain valid. 15 blocks verified.
+2026-02-20 16:17:05,978 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 16:17:05,981 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 16:17:05,985 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 16:17:10,926 network.tunnel INFO New connection from ('127.0.0.1', 63562)
+2026-02-20 16:17:10,935 network.tunnel INFO Server: Received client init from AegisCrypt User (0035e7d4ee1eeeba...)
+2026-02-20 16:17:10,944 network.tunnel INFO Server: Handshake COMPLETE for 0035e7d4ee1eeeba...
+2026-02-20 16:17:10,949 blockchain.ledger INFO Block 15 added: 0035e7d4ee1eeeba... type=CLIENT v=0
+2026-02-20 16:17:16,514 network.tunnel INFO New connection from ('127.0.0.1', 63579)
+2026-02-20 16:17:16,526 network.tunnel INFO Server: Received client init from AegisClient_2 (0064aba233d95ed7...)
+2026-02-20 16:17:16,533 network.tunnel INFO Server: Handshake COMPLETE for 0064aba233d95ed7...
+2026-02-20 16:17:16,538 blockchain.ledger INFO Block 16 added: 0064aba233d95ed7... type=CLIENT v=0
+2026-02-20 16:22:39,785 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 16:22:39,871 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 16:22:39,889 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 16:22:39,894 aegiscrypt.server INFO Server Node ID: 1563afa79f705f5ba1e7137b3b8b3f0b9d6dcb0cf99be3e8ac691e0d12ac6707
+2026-02-20 16:22:39,897 blockchain.ledger INFO Loaded 17 blocks from data/blockchain_server.db
+2026-02-20 16:22:39,898 aegiscrypt.server INFO Blockchain verified: Chain valid. 17 blocks verified.
+2026-02-20 16:22:39,899 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 16:22:39,899 network.tunnel ERROR Failed to bind to 0.0.0.0:5555: [Errno 48] Address already in use
+2026-02-20 16:22:39,908 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 16:22:44,882 network.tunnel INFO New connection from ('127.0.0.1', 63655)
+2026-02-20 16:22:44,892 network.tunnel INFO Server: Received client init from AegisCrypt User (e709be3377a667eb...)
+2026-02-20 16:22:44,903 network.tunnel INFO Server: Handshake COMPLETE for e709be3377a667eb...
+2026-02-20 16:22:44,914 blockchain.ledger INFO Block 17 added: e709be3377a667eb... type=CLIENT v=0
+2026-02-20 16:22:44,923 network.tunnel WARNING Connection to e709be33 lost: Socket closed after 0/4 bytes
+2026-02-20 16:22:50,058 network.tunnel INFO New connection from ('127.0.0.1', 63656)
+2026-02-20 16:22:50,084 network.tunnel INFO Server: Received client init from AegisClient_2 (ead8a8ffd54e5a1b...)
+2026-02-20 16:22:50,100 network.tunnel INFO Server: Handshake COMPLETE for ead8a8ffd54e5a1b...
+2026-02-20 16:22:50,114 blockchain.ledger INFO Block 18 added: ead8a8ffd54e5a1b... type=CLIENT v=0
+2026-02-20 16:22:50,149 network.tunnel WARNING Connection to 0064aba2 lost: Socket closed after 0/4 bytes
+2026-02-20 16:40:43,503 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 16:40:43,611 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 16:40:43,633 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 16:40:43,637 aegiscrypt.server INFO Server Node ID: 65af27b8bc89ba5cb9f97201f6d47a7c267274db232f49b908787ef0fa3e0540
+2026-02-20 16:40:43,642 blockchain.ledger INFO Loaded 19 blocks from data/blockchain_server.db
+2026-02-20 16:40:43,642 aegiscrypt.server INFO Blockchain verified: Chain valid. 19 blocks verified.
+2026-02-20 16:40:43,643 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 16:40:43,644 network.tunnel ERROR Failed to bind to 0.0.0.0:5555: [Errno 48] Address already in use
+2026-02-20 16:40:43,652 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 17:08:58,157 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 17:08:58,232 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 17:08:58,256 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 17:08:58,276 aegiscrypt.server INFO Server Node ID: a8fc1cd4885143d5a949e6d1c3178a6e29c4703f9429bb14f353ea005d6434c5
+2026-02-20 17:08:58,283 blockchain.ledger INFO Loaded 19 blocks from data/blockchain_server.db
+2026-02-20 17:08:58,284 aegiscrypt.server INFO Blockchain verified: Chain valid. 19 blocks verified.
+2026-02-20 17:08:58,285 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 17:08:58,285 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 17:08:58,294 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 17:09:09,846 network.tunnel INFO New connection from ('127.0.0.1', 57676)
+2026-02-20 17:09:09,852 network.tunnel INFO Server: Received client init from AegisCrypt User (e2ca9265a2270e37...)
+2026-02-20 17:09:09,866 network.tunnel INFO Server: Handshake COMPLETE for e2ca9265a2270e37...
+2026-02-20 17:09:09,872 blockchain.ledger INFO Block 19 added: e2ca9265a2270e37... type=CLIENT v=0
+2026-02-20 17:09:22,972 network.tunnel INFO New connection from ('127.0.0.1', 57714)
+2026-02-20 17:09:23,067 network.tunnel INFO Server: Received client init from AegisClient_2 (f410ce34d80f4448...)
+2026-02-20 17:09:23,097 network.tunnel INFO Server: Handshake COMPLETE for f410ce34d80f4448...
+2026-02-20 17:09:23,109 blockchain.ledger INFO Block 20 added: f410ce34d80f4448... type=CLIENT v=0
+2026-02-20 17:11:18,211 aegiscrypt.server WARNING Admin Action: Kicking e2ca9265 - Reason: Kicked by administrator
+2026-02-20 17:11:18,214 network.tunnel WARNING Connection to e2ca9265 lost: [Errno 9] Bad file descriptor
+2026-02-20 17:11:20,740 aegiscrypt.server WARNING Admin Action: Kicking f410ce34 - Reason: Kicked by administrator
+2026-02-20 17:11:20,741 network.tunnel WARNING Connection to f410ce34 lost: [Errno 9] Bad file descriptor
+2026-02-20 17:12:05,743 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 17:12:05,850 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 17:12:05,872 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 17:12:05,877 aegiscrypt.server INFO Server Node ID: ca67fa8a6027a39607530a37b12f33c0c95817fdd278afdd1ee9b9ffb72063ef
+2026-02-20 17:12:05,880 blockchain.ledger INFO Loaded 21 blocks from data/blockchain_server.db
+2026-02-20 17:12:05,881 aegiscrypt.server INFO Blockchain verified: Chain valid. 21 blocks verified.
+2026-02-20 17:12:05,882 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 17:12:05,884 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 17:12:05,892 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 17:12:10,688 network.tunnel INFO New connection from ('127.0.0.1', 58022)
+2026-02-20 17:12:10,697 network.tunnel INFO Server: Received client init from AegisCrypt User (0a6d35f77518118e...)
+2026-02-20 17:12:10,701 network.tunnel INFO Server: Handshake COMPLETE for 0a6d35f77518118e...
+2026-02-20 17:12:10,708 blockchain.ledger INFO Block 21 added: 0a6d35f77518118e... type=CLIENT v=0
+2026-02-20 17:12:15,418 network.tunnel INFO New connection from ('127.0.0.1', 58040)
+2026-02-20 17:12:15,431 network.tunnel INFO Server: Received client init from AegisClient_2 (6a74556b761d62e9...)
+2026-02-20 17:12:15,435 network.tunnel INFO Server: Handshake COMPLETE for 6a74556b761d62e9...
+2026-02-20 17:12:15,442 blockchain.ledger INFO Block 22 added: 6a74556b761d62e9... type=CLIENT v=0
+2026-02-20 17:25:23,826 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 17:25:23,924 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 17:25:23,951 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 17:25:23,958 aegiscrypt.server INFO Server Node ID: 16eb6cc9384c0811e612f1d5c125b488177f70091b0eb3e572dcc499f949717d
+2026-02-20 17:25:23,962 blockchain.ledger INFO Loaded 23 blocks from data/blockchain_server.db
+2026-02-20 17:25:23,963 aegiscrypt.server INFO Blockchain verified: Chain valid. 23 blocks verified.
+2026-02-20 17:25:23,965 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 17:25:23,965 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 17:25:23,975 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 17:25:29,170 network.tunnel INFO New connection from ('127.0.0.1', 58405)
+2026-02-20 17:25:29,180 network.tunnel INFO Server: Received client init from AegisCrypt User (8bd760a7e58439c8...)
+2026-02-20 17:25:29,188 network.tunnel INFO Server: Handshake COMPLETE for 8bd760a7e58439c8...
+2026-02-20 17:25:29,192 blockchain.ledger INFO Block 23 added: 8bd760a7e58439c8... type=CLIENT v=0
+2026-02-20 17:25:34,721 network.tunnel INFO New connection from ('127.0.0.1', 58418)
+2026-02-20 17:25:34,740 network.tunnel INFO Server: Received client init from AegisClient_2 (44dec079f05218f4...)
+2026-02-20 17:25:34,747 network.tunnel INFO Server: Handshake COMPLETE for 44dec079f05218f4...
+2026-02-20 17:25:34,753 blockchain.ledger INFO Block 24 added: 44dec079f05218f4... type=CLIENT v=0
+2026-02-20 17:29:50,237 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 17:29:50,334 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 17:29:50,354 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 17:29:50,363 aegiscrypt.server INFO Server Node ID: 1c62e675bc7ea75ca8e1af323d8e01d9483a04b3ea184ca94e87260434ad2f24
+2026-02-20 17:29:50,367 blockchain.ledger INFO Loaded 25 blocks from data/blockchain_server.db
+2026-02-20 17:29:50,368 aegiscrypt.server INFO Blockchain verified: Chain valid. 25 blocks verified.
+2026-02-20 17:29:50,369 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 17:29:50,370 network.tunnel ERROR Failed to bind to 0.0.0.0:5555: [Errno 48] Address already in use
+2026-02-20 17:29:50,377 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 17:29:55,260 network.tunnel INFO New connection from ('127.0.0.1', 58489)
+2026-02-20 17:29:55,266 network.tunnel INFO Server: Received client init from AegisCrypt User (71aa87c822e73297...)
+2026-02-20 17:29:55,270 network.tunnel INFO Server: Handshake COMPLETE for 71aa87c822e73297...
+2026-02-20 17:29:55,273 blockchain.ledger INFO Block 25 added: 71aa87c822e73297... type=CLIENT v=0
+2026-02-20 17:29:55,282 network.tunnel WARNING Connection to 71aa87c8 lost: Socket closed after 0/4 bytes
+2026-02-20 17:30:00,482 network.tunnel INFO New connection from ('127.0.0.1', 58492)
+2026-02-20 17:30:00,491 network.tunnel INFO Server: Received client init from AegisClient_2 (a3de7828c8895029...)
+2026-02-20 17:30:00,497 network.tunnel INFO Server: Handshake COMPLETE for a3de7828c8895029...
+2026-02-20 17:30:00,502 blockchain.ledger INFO Block 26 added: a3de7828c8895029... type=CLIENT v=0
+2026-02-20 17:30:00,510 network.tunnel WARNING Connection to a3de7828 lost: Socket closed after 0/4 bytes
+2026-02-20 17:33:58,360 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 17:33:58,447 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 17:33:58,464 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 17:33:58,468 aegiscrypt.server INFO Server Node ID: b211519a170c25621b10da911f5ff104436f82574a812dd22be153b067b590a0
+2026-02-20 17:33:58,471 blockchain.ledger INFO Loaded 27 blocks from data/blockchain_server.db
+2026-02-20 17:33:58,472 aegiscrypt.server INFO Blockchain verified: Chain valid. 27 blocks verified.
+2026-02-20 17:33:58,473 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 17:33:58,475 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 17:33:58,482 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 17:34:00,376 network.tunnel INFO New connection from ('127.0.0.1', 58622)
+2026-02-20 17:34:00,384 network.tunnel INFO Server: Received client init from AegisCrypt User (c9f36755268efa2c...)
+2026-02-20 17:34:00,392 network.tunnel INFO Server: Handshake COMPLETE for c9f36755268efa2c...
+2026-02-20 17:34:00,397 blockchain.ledger INFO Block 27 added: c9f36755268efa2c... type=CLIENT v=0
+2026-02-20 17:34:02,558 network.tunnel INFO New connection from ('127.0.0.1', 58627)
+2026-02-20 17:34:02,567 network.tunnel INFO Server: Received client init from AegisClient_2 (ce2c581245bd6eb2...)
+2026-02-20 17:34:02,572 network.tunnel INFO Server: Handshake COMPLETE for ce2c581245bd6eb2...
+2026-02-20 17:34:02,577 blockchain.ledger INFO Block 28 added: ce2c581245bd6eb2... type=CLIENT v=0
+2026-02-20 18:05:01,849 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-02-20 18:05:01,912 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 18:05:01,992 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 18:05:02,027 aegiscrypt.server INFO Server Node ID: 1365c8a17ae7575d0236a6eba6e861daf3a7362e08170a929cb3d6722c64256e
+2026-02-20 18:05:02,035 blockchain.ledger INFO Loaded 29 blocks from data/blockchain_server.db
+2026-02-20 18:05:02,036 aegiscrypt.server INFO Blockchain verified: Chain valid. 29 blocks verified.
+2026-02-20 18:05:02,038 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-02-20 18:05:02,038 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-02-20 18:05:02,051 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-02-20 18:05:07,003 network.tunnel INFO New connection from ('127.0.0.1', 59059)
+2026-02-20 18:05:07,009 network.tunnel INFO Server: Received client init from Client 1 (81bfcce3b6be8f90...)
+2026-02-20 18:05:07,017 network.tunnel INFO Server: Handshake COMPLETE for 81bfcce3b6be8f90...
+2026-02-20 18:05:07,021 blockchain.ledger INFO Block 29 added: 81bfcce3b6be8f90... type=CLIENT v=0
+2026-02-20 18:21:38,959 network.tunnel INFO New connection from ('192.168.1.12', 60984)
+2026-02-20 18:21:38,962 network.tunnel INFO Server: Received client init from Client 2 (eeaf9153a0c742ac...)
+2026-02-20 18:21:38,972 network.tunnel INFO Server: Handshake COMPLETE for eeaf9153a0c742ac...
+2026-02-20 18:21:38,978 blockchain.ledger INFO Block 30 added: eeaf9153a0c742ac... type=CLIENT v=0
+2026-02-20 18:57:53,025 network.tunnel WARNING Heartbeat timeout for 81bfcce3
+2026-02-20 18:57:53,089 network.tunnel WARNING Connection to 81bfcce3 lost: [Errno 9] Bad file descriptor
+2026-02-20 18:57:53,093 network.tunnel WARNING Heartbeat timeout for eeaf9153
+2026-02-20 18:57:53,101 network.tunnel WARNING Connection to eeaf9153 lost: [Errno 9] Bad file descriptor
+2026-03-04 23:08:01,722 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-03-04 23:08:01,786 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-04 23:08:01,809 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-04 23:08:01,825 aegiscrypt.server INFO Server Node ID: 8b5f3368d6b99bc7f9410a0aa3fd8a46fd3dca23ca7f371b1f7f833d97ac2ee4
+2026-03-04 23:08:01,833 blockchain.ledger INFO Loaded 31 blocks from data/blockchain_server.db
+2026-03-04 23:08:01,834 aegiscrypt.server INFO Blockchain verified: Chain valid. 31 blocks verified.
+2026-03-04 23:08:01,835 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-03-04 23:08:01,835 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-03-04 23:08:01,842 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-03-04 23:08:48,784 aegiscrypt.server INFO Server shutting down.
+2026-03-05 11:42:01,829 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-03-05 11:42:01,909 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-05 11:42:01,926 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-05 11:42:01,930 aegiscrypt.server INFO Server Node ID: 0e1f29c037756387de2c8e58dd8eb4e2858345402769662cd824750e8adf002e
+2026-03-05 11:42:01,933 blockchain.ledger INFO Loaded 31 blocks from data/blockchain_server.db
+2026-03-05 11:42:01,934 aegiscrypt.server INFO Blockchain verified: Chain valid. 31 blocks verified.
+2026-03-05 11:42:01,935 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-03-05 11:42:01,936 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-03-05 11:42:01,942 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-03-05 11:45:39,105 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-03-05 11:45:39,162 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-05 11:45:39,176 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-05 11:45:39,179 aegiscrypt.server INFO Server Node ID: defa74a3d5046dec3c903f9fcefdab1a32e2450a545df256fb1f3afcf68578ab
+2026-03-05 11:45:39,181 blockchain.ledger INFO Loaded 31 blocks from data/blockchain_server.db
+2026-03-05 11:45:39,182 aegiscrypt.server INFO Blockchain verified: Chain valid. 31 blocks verified.
+2026-03-05 11:45:39,182 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-03-05 11:45:39,185 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-03-05 11:45:39,188 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-03-05 11:46:22,396 network.tunnel INFO New connection from ('172.20.10.3', 51651)
+2026-03-05 11:46:22,457 network.tunnel INFO Server: Received client init from Koushik (bf929be2a85dbfb9...)
+2026-03-05 11:46:22,489 network.tunnel INFO Server: Handshake COMPLETE for bf929be2a85dbfb9...
+2026-03-05 11:46:22,496 blockchain.ledger INFO Block 31 added: bf929be2a85dbfb9... type=CLIENT v=0
+2026-03-05 11:47:07,509 network.tunnel INFO New connection from ('127.0.0.1', 50101)
+2026-03-05 11:47:07,515 network.tunnel INFO Server: Received client init from Harsh (13409155f57cf590...)
+2026-03-05 11:47:07,519 network.tunnel INFO Server: Handshake COMPLETE for 13409155f57cf590...
+2026-03-05 11:47:07,523 blockchain.ledger INFO Block 32 added: 13409155f57cf590... type=CLIENT v=0
+2026-03-05 11:50:30,133 network.tunnel WARNING Connection to 13409155 lost: Socket closed after 0/4 bytes
+2026-03-05 11:50:35,909 aegiscrypt.server INFO Server shutting down.
+2026-03-05 12:28:52,896 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-03-05 12:28:52,994 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-05 12:28:53,016 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-05 12:28:53,033 aegiscrypt.server INFO Server Node ID: bcc5a858ac0eaf754d90d980ba25dee28c9c45ce32ac26827a9f802c785c917a
+2026-03-05 12:28:53,040 blockchain.ledger INFO Loaded 33 blocks from data/blockchain_server.db
+2026-03-05 12:28:53,041 aegiscrypt.server INFO Blockchain verified: Chain valid. 33 blocks verified.
+2026-03-05 12:28:53,042 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-03-05 12:28:53,042 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-03-05 12:28:53,048 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-03-05 12:30:48,573 network.tunnel INFO New connection from ('172.20.10.3', 54912)
+2026-03-05 12:30:48,590 network.tunnel INFO Server: Received client init from Koushik (e0bf5fce58279641...)
+2026-03-05 12:30:48,611 network.tunnel INFO Server: Handshake COMPLETE for e0bf5fce58279641...
+2026-03-05 12:30:48,615 blockchain.ledger INFO Block 33 added: e0bf5fce58279641... type=CLIENT v=0
+2026-03-05 12:32:18,170 network.tunnel INFO New connection from ('127.0.0.1', 50394)
+2026-03-05 12:32:18,178 network.tunnel INFO Server: Received client init from Harsh (1e99c6ea7f629b82...)
+2026-03-05 12:32:18,181 network.tunnel INFO Server: Handshake COMPLETE for 1e99c6ea7f629b82...
+2026-03-05 12:32:18,186 blockchain.ledger INFO Block 34 added: 1e99c6ea7f629b82... type=CLIENT v=0
+2026-03-05 12:38:32,546 network.tunnel WARNING Connection to e0bf5fce lost: [Errno 54] Connection reset by peer
+2026-03-05 12:41:25,775 network.tunnel INFO New connection from ('172.20.10.3', 59126)
+2026-03-05 12:41:25,807 network.tunnel INFO Server: Received client init from Koushik (29d6d17ff15f0642...)
+2026-03-05 12:41:25,820 network.tunnel INFO Server: Handshake COMPLETE for 29d6d17ff15f0642...
+2026-03-05 12:41:25,828 blockchain.ledger INFO Block 35 added: 29d6d17ff15f0642... type=CLIENT v=0
+2026-03-05 12:44:16,649 network.tunnel WARNING Connection to 1e99c6ea lost: Socket closed after 0/4 bytes
+2026-03-05 12:44:18,994 network.tunnel WARNING Connection to 29d6d17f lost: [Errno 54] Connection reset by peer
+2026-03-05 12:44:19,696 aegiscrypt.server INFO Server shutting down.
+2026-03-05 13:47:28,822 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-03-05 13:47:28,936 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-05 13:47:28,960 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-05 13:47:28,979 aegiscrypt.server INFO Server Node ID: 0d137f75d1c22558c7c8f7e9c229e8bfafdd65041b7cb4f5082694c2bdc8c7e4
+2026-03-05 13:47:28,987 blockchain.ledger INFO Loaded 36 blocks from data/blockchain_server.db
+2026-03-05 13:47:28,987 aegiscrypt.server INFO Blockchain verified: Chain valid. 36 blocks verified.
+2026-03-05 13:47:28,989 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-03-05 13:47:28,991 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-03-05 13:47:28,995 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-03-05 13:47:39,278 network.tunnel INFO New connection from ('127.0.0.1', 50536)
+2026-03-05 13:47:39,286 network.tunnel INFO Server: Received client init from Harsh (162563861ea88bd7...)
+2026-03-05 13:47:39,292 network.tunnel INFO Server: Handshake COMPLETE for 162563861ea88bd7...
+2026-03-05 13:47:39,296 blockchain.ledger INFO Block 36 added: 162563861ea88bd7... type=CLIENT v=0
+2026-03-05 13:49:56,023 network.tunnel WARNING Connection to 16256386 lost: Socket closed after 0/4 bytes
+2026-03-05 13:49:58,744 aegiscrypt.server INFO Server shutting down.
+2026-03-05 15:27:27,808 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-03-05 15:27:27,879 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-05 15:27:27,893 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-05 15:27:27,896 aegiscrypt.server INFO Server Node ID: 77414cb38b3987a30defdbfa718e31c6752e93d0bfda6f4351f37c4a13424a4b
+2026-03-05 15:27:27,898 blockchain.ledger INFO Loaded 37 blocks from data/blockchain_server.db
+2026-03-05 15:27:27,899 aegiscrypt.server INFO Blockchain verified: Chain valid. 37 blocks verified.
+2026-03-05 15:27:27,900 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-03-05 15:27:27,902 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-03-05 15:27:27,906 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-03-05 15:27:37,649 network.tunnel INFO New connection from ('127.0.0.1', 51051)
+2026-03-05 15:27:37,656 network.tunnel INFO Server: Received client init from Harsh (56a7648e77dae116...)
+2026-03-05 15:27:37,662 network.tunnel INFO Server: Handshake COMPLETE for 56a7648e77dae116...
+2026-03-05 15:27:37,666 blockchain.ledger INFO Block 37 added: 56a7648e77dae116... type=CLIENT v=0
+2026-03-05 15:30:37,801 network.tunnel INFO New connection from ('10.180.155.178', 60093)
+2026-03-05 15:30:37,847 network.tunnel INFO Server: Received client init from Koushik (3efa411896ebcfd6...)
+2026-03-05 15:30:37,860 network.tunnel INFO Server: Handshake COMPLETE for 3efa411896ebcfd6...
+2026-03-05 15:30:37,867 blockchain.ledger INFO Block 38 added: 3efa411896ebcfd6... type=CLIENT v=0
+2026-03-05 15:39:02,622 network.tunnel WARNING Connection to 3efa4118 lost: [Errno 54] Connection reset by peer
+2026-03-05 15:39:09,179 network.tunnel INFO New connection from ('10.180.155.178', 54746)
+2026-03-05 15:39:09,247 network.tunnel INFO Server: Received client init from Koushik (abd0d7d39952fd66...)
+2026-03-05 15:39:09,262 network.tunnel INFO Server: Handshake COMPLETE for abd0d7d39952fd66...
+2026-03-05 15:39:09,271 blockchain.ledger INFO Block 39 added: abd0d7d39952fd66... type=CLIENT v=0
+2026-03-05 15:39:37,229 aegiscrypt.server INFO Server shutting down.
+2026-03-05 15:39:48,156 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-03-05 15:39:48,250 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-05 15:39:48,266 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-05 15:39:48,270 aegiscrypt.server INFO Server Node ID: 40ab4a9b365558022a5a9e8d99edb4da8a1a5a1088b76b59b430b42711a4bf90
+2026-03-05 15:39:48,274 blockchain.ledger INFO Loaded 40 blocks from data/blockchain_server.db
+2026-03-05 15:39:48,275 aegiscrypt.server INFO Blockchain verified: Chain valid. 40 blocks verified.
+2026-03-05 15:39:48,276 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-03-05 15:39:48,276 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-03-05 15:39:48,283 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-03-05 15:39:55,580 network.tunnel INFO New connection from ('127.0.0.1', 51198)
+2026-03-05 15:39:55,587 network.tunnel INFO Server: Received client init from Harsh (d8e28275115cfeff...)
+2026-03-05 15:39:55,592 network.tunnel INFO Server: Handshake COMPLETE for d8e28275115cfeff...
+2026-03-05 15:39:55,596 blockchain.ledger INFO Block 40 added: d8e28275115cfeff... type=CLIENT v=0
+2026-03-05 15:40:04,108 network.tunnel INFO New connection from ('10.180.155.178', 62039)
+2026-03-05 15:40:04,170 network.tunnel INFO Server: Received client init from Koushik (a2726ea4cf729923...)
+2026-03-05 15:40:04,183 network.tunnel INFO Server: Handshake COMPLETE for a2726ea4cf729923...
+2026-03-05 15:40:04,189 blockchain.ledger INFO Block 41 added: a2726ea4cf729923... type=CLIENT v=0
+2026-03-05 19:56:05,358 network.tunnel WARNING Heartbeat timeout for d8e28275
+2026-03-05 19:56:05,366 network.tunnel WARNING Connection to d8e28275 lost: [Errno 9] Bad file descriptor
+2026-03-05 19:56:05,366 network.tunnel WARNING Heartbeat timeout for a2726ea4
+2026-03-05 19:56:05,368 network.tunnel ERROR Send to a2726ea4 failed: [Errno 9] Bad file descriptor
+2026-03-05 19:56:05,369 network.tunnel WARNING Connection to a2726ea4 lost: [Errno 9] Bad file descriptor
+2026-03-05 19:56:25,900 aegiscrypt.server INFO Server shutting down.
+2026-03-21 08:39:44,179 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-03-21 08:39:44,291 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-21 08:39:44,316 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-21 08:39:44,334 aegiscrypt.server INFO Server Node ID: 98b19c633fd24c089fd13e5ced737d6fba7247b4e19cd5ae73cead81fd866127
+2026-03-21 08:39:44,347 blockchain.ledger INFO Loaded 42 blocks from data/blockchain_server.db
+2026-03-21 08:39:44,348 aegiscrypt.server INFO Blockchain verified: Chain valid. 42 blocks verified.
+2026-03-21 08:39:44,349 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-03-21 08:39:44,350 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-03-21 08:39:44,356 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-03-21 08:39:49,357 network.tunnel INFO New connection from ('127.0.0.1', 57338)
+2026-03-21 08:39:49,366 network.tunnel INFO Server: Received client init from Harsh (f6747489cbd4b202...)
+2026-03-21 08:39:49,375 network.tunnel INFO Server: Handshake COMPLETE for f6747489cbd4b202...
+2026-03-21 08:39:49,382 blockchain.ledger INFO Block 42 added: f6747489cbd4b202... type=CLIENT v=0
+2026-03-21 08:39:49,774 network.tunnel WARNING Connection to f6747489 lost: Socket closed after 0/4 bytes
+2026-03-21 08:39:53,551 network.tunnel INFO New connection from ('127.0.0.1', 57341)
+2026-03-21 08:39:53,558 network.tunnel INFO Server: Received client init from AegisClient_2 (75c2018d75422ba5...)
+2026-03-21 08:39:53,561 network.tunnel INFO Server: Handshake COMPLETE for 75c2018d75422ba5...
+2026-03-21 08:39:53,566 blockchain.ledger INFO Block 43 added: 75c2018d75422ba5... type=CLIENT v=0
+2026-03-21 08:39:54,218 network.tunnel WARNING Connection to 75c2018d lost: Socket closed after 0/4 bytes
+2026-03-21 08:40:05,061 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-03-21 08:40:05,120 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-21 08:40:05,133 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-21 08:40:05,136 aegiscrypt.server INFO Server Node ID: bd67037b0e6f5b93a4b1cdb1ae0fe0fc0e49b9f29d5a32a112c66d30f2b7cd1d
+2026-03-21 08:40:05,138 blockchain.ledger INFO Loaded 44 blocks from data/blockchain_server.db
+2026-03-21 08:40:05,138 aegiscrypt.server INFO Blockchain verified: Chain valid. 44 blocks verified.
+2026-03-21 08:40:05,139 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-03-21 08:40:05,140 network.tunnel ERROR Failed to bind to 0.0.0.0:5555: [Errno 48] Address already in use
+2026-03-21 08:40:05,145 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-03-21 08:40:06,030 network.tunnel INFO New connection from ('127.0.0.1', 57344)
+2026-03-21 08:40:06,036 network.tunnel INFO Server: Received client init from Harsh (88560f44a380d443...)
+2026-03-21 08:40:06,039 network.tunnel INFO Server: Handshake COMPLETE for 88560f44a380d443...
+2026-03-21 08:40:06,043 blockchain.ledger INFO Block 44 added: 88560f44a380d443... type=CLIENT v=0
+2026-03-21 08:40:07,120 network.tunnel INFO New connection from ('127.0.0.1', 57345)
+2026-03-21 08:40:07,129 network.tunnel INFO Server: Received client init from AegisClient_2 (309f47ddf6355bd6...)
+2026-03-21 08:40:07,134 network.tunnel INFO Server: Handshake COMPLETE for 309f47ddf6355bd6...
+2026-03-21 08:40:07,142 blockchain.ledger INFO Block 45 added: 309f47ddf6355bd6... type=CLIENT v=0
+2026-03-21 09:05:11,024 aegiscrypt.server INFO AegisCrypt Server starting...
+2026-03-21 09:05:11,124 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-21 09:05:11,153 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-21 09:05:11,173 aegiscrypt.server INFO Server Node ID: 6666e5867586dcb71b65d0f9213032a8587a1322d40ee736c5d656b67597c649
+2026-03-21 09:05:11,182 blockchain.ledger INFO Loaded 46 blocks from data/blockchain_server.db
+2026-03-21 09:05:11,183 aegiscrypt.server INFO Blockchain verified: Chain valid. 46 blocks verified.
+2026-03-21 09:05:11,185 aegiscrypt.server INFO Listening on 0.0.0.0:5555
+2026-03-21 09:05:11,185 network.tunnel INFO Tunnel server listening on 0.0.0.0:5555
+2026-03-21 09:05:11,192 aegiscrypt.server INFO Dashboard at http://localhost:8503
+2026-03-21 09:05:12,024 network.tunnel INFO New connection from ('127.0.0.1', 57524)
+2026-03-21 09:05:12,035 network.tunnel INFO Server: Received client init from Harsh (05520848b126e86c...)
+2026-03-21 09:05:12,045 network.tunnel INFO Server: Handshake COMPLETE for 05520848b126e86c...
+2026-03-21 09:05:12,052 blockchain.ledger INFO Block 46 added: 05520848b126e86c... type=CLIENT v=0
+2026-03-21 09:05:13,014 network.tunnel INFO New connection from ('127.0.0.1', 57526)
+2026-03-21 09:05:13,021 network.tunnel INFO Server: Received client init from AegisClient_2 (8a4684324ab55d1c...)
+2026-03-21 09:05:13,026 network.tunnel INFO Server: Handshake COMPLETE for 8a4684324ab55d1c...
+2026-03-21 09:05:13,030 blockchain.ledger INFO Block 47 added: 8a4684324ab55d1c... type=CLIENT v=0

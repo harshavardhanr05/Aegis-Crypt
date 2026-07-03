@@ -1,0 +1,1 @@
+SHA3-256(downloads_client2/test_file.bin)= 688fb7f3851c9dd7bf10c9df46b0d84f00a7da22ec55a8c9b31e8c33488f0caa

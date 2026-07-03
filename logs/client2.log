@@ -1,0 +1,911 @@
+2026-02-20 15:25:10,746 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 15:25:10,800 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 15:25:10,816 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 15:25:10,821 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 15:25:10,829 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 15:25:10,829 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 15:25:10,830 network.tunnel INFO Client: Received server init from efd1e2511d664c08...
+2026-02-20 15:25:10,830 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 15:25:10,830 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 15:25:10,830 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 15:25:10,831 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 15:25:10,831 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 15:25:10,832 network.tunnel DEBUG Client: Derived AES Key Hash: a50ecccadd7835af...
+2026-02-20 15:25:10,833 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 15:25:10,834 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 15:25:10,835 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 15:25:10,839 network.tunnel DEBUG Received packet type 13 from efd1e251
+2026-02-20 15:25:10,839 network.tunnel DEBUG Received packet type 9 from efd1e251
+2026-02-20 15:25:20,851 network.tunnel DEBUG Received packet type 11 from efd1e251
+2026-02-20 15:25:23,980 network.tunnel DEBUG Received packet type 5 from efd1e251
+2026-02-20 15:25:23,984 network.messaging DEBUG Message RECEIVED persisted: 7a8d7f26
+2026-02-20 15:25:29,026 network.tunnel DEBUG Received packet type 6 from efd1e251
+2026-02-20 15:25:29,026 network.file_transfer INFO Incoming file: test_file.bin (5242880 bytes) from efd1e251
+2026-02-20 15:25:29,039 network.tunnel DEBUG Received packet type 7 from efd1e251
+2026-02-20 15:25:29,044 network.tunnel DEBUG Received packet type 7 from efd1e251
+2026-02-20 15:25:29,047 network.tunnel DEBUG Received packet type 7 from efd1e251
+2026-02-20 15:25:29,049 network.tunnel DEBUG Received packet type 7 from efd1e251
+2026-02-20 15:25:29,051 network.tunnel DEBUG Received packet type 7 from efd1e251
+2026-02-20 15:25:29,071 network.file_transfer INFO File transfer SUCCESS: test_file.bin
+2026-02-20 15:25:40,853 network.tunnel DEBUG Received packet type 11 from efd1e251
+2026-02-20 15:25:54,440 network.tunnel DEBUG Received packet type 13 from efd1e251
+2026-02-20 15:31:40,288 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 15:31:40,360 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 15:31:40,375 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 15:31:40,378 blockchain.ledger INFO Loaded 3 blocks from data/blockchain_client2.db
+2026-02-20 15:31:40,378 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 15:31:40,389 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 15:31:40,390 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 15:31:40,390 network.tunnel INFO Client: Received server init from 946216a9e342f6d8...
+2026-02-20 15:31:40,391 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 15:31:40,391 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 15:31:40,391 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 15:31:40,392 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 15:31:40,393 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 15:31:40,394 network.tunnel DEBUG Client: Derived AES Key Hash: 8ef4cbe38154c6b9...
+2026-02-20 15:31:40,394 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 15:31:40,395 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 15:31:40,396 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 15:31:40,404 network.tunnel DEBUG Received packet type 13 from 946216a9
+2026-02-20 15:31:40,404 network.tunnel DEBUG Received packet type 9 from 946216a9
+2026-02-20 15:31:42,925 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:32:02,928 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:32:22,929 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:32:40,827 network.tunnel DEBUG Received packet type 6 from 946216a9
+2026-02-20 15:32:40,829 network.file_transfer INFO Incoming file: Raisin.csv (68216 bytes) from 946216a9
+2026-02-20 15:32:40,830 network.tunnel DEBUG Received packet type 7 from 946216a9
+2026-02-20 15:32:40,837 network.file_transfer INFO File transfer SUCCESS: Raisin.csv
+2026-02-20 15:32:40,838 network.tunnel DEBUG Received packet type 6 from 946216a9
+2026-02-20 15:32:40,841 network.file_transfer INFO Incoming file: newplot.png (250931 bytes) from 946216a9
+2026-02-20 15:32:40,849 network.tunnel DEBUG Received packet type 7 from 946216a9
+2026-02-20 15:32:40,852 network.file_transfer INFO File transfer SUCCESS: newplot_1771581760.png
+2026-02-20 15:32:40,859 network.tunnel DEBUG Received packet type 6 from 946216a9
+2026-02-20 15:32:40,860 network.file_transfer INFO Incoming file: ml-latest-small.zip (978202 bytes) from 946216a9
+2026-02-20 15:32:40,879 network.tunnel DEBUG Received packet type 7 from 946216a9
+2026-02-20 15:32:40,899 network.file_transfer INFO File transfer SUCCESS: ml-latest-small.zip
+2026-02-20 15:32:42,929 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:33:02,932 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:33:22,934 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:33:42,939 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:34:02,938 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:34:22,941 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:34:42,944 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:35:02,948 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:35:22,951 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:35:42,951 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:36:02,955 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:36:22,956 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:36:42,960 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:37:02,964 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:37:22,967 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:37:42,970 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:38:02,972 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:38:22,976 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:38:42,975 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:39:02,983 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:39:22,983 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:39:42,987 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:40:02,990 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:40:22,993 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:40:42,997 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:41:03,001 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:41:23,001 network.tunnel DEBUG Received packet type 11 from 946216a9
+2026-02-20 15:41:47,957 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 15:41:48,066 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 15:41:48,118 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 15:41:48,131 blockchain.ledger INFO Loaded 5 blocks from data/blockchain_client2.db
+2026-02-20 15:41:48,133 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 15:41:48,164 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 15:41:48,166 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 15:41:48,167 network.tunnel INFO Client: Received server init from 0ad87304a6f4cea4...
+2026-02-20 15:41:48,168 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 15:41:48,168 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 15:41:48,168 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 15:41:48,169 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 15:41:48,169 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 15:41:48,172 network.tunnel DEBUG Client: Derived AES Key Hash: 235f156939c79cbe...
+2026-02-20 15:41:48,174 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 15:41:48,177 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 15:41:48,177 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 15:41:48,182 network.tunnel DEBUG Received packet type 13 from 0ad87304
+2026-02-20 15:41:48,183 network.tunnel DEBUG Received packet type 9 from 0ad87304
+2026-02-20 15:41:57,495 network.tunnel DEBUG Received packet type 11 from 0ad87304
+2026-02-20 15:42:17,497 network.tunnel DEBUG Received packet type 11 from 0ad87304
+2026-02-20 15:42:37,497 network.tunnel DEBUG Received packet type 11 from 0ad87304
+2026-02-20 15:42:57,500 network.tunnel DEBUG Received packet type 11 from 0ad87304
+2026-02-20 15:43:17,503 network.tunnel DEBUG Received packet type 11 from 0ad87304
+2026-02-20 15:43:41,610 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 15:43:41,743 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 15:43:41,778 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 15:43:41,782 blockchain.ledger INFO Loaded 7 blocks from data/blockchain_client2.db
+2026-02-20 15:43:41,782 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 15:43:41,797 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 15:43:41,798 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 15:43:41,798 network.tunnel INFO Client: Received server init from 7c4ae3cd71f6683b...
+2026-02-20 15:43:41,799 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 15:43:41,800 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 15:43:41,800 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 15:43:41,801 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 15:43:41,802 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 15:43:41,806 network.tunnel DEBUG Client: Derived AES Key Hash: 343695da5942551e...
+2026-02-20 15:43:41,806 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 15:43:41,810 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 15:43:41,810 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 15:43:41,816 network.tunnel DEBUG Received packet type 13 from 7c4ae3cd
+2026-02-20 15:43:41,817 network.tunnel DEBUG Received packet type 9 from 7c4ae3cd
+2026-02-20 15:43:57,778 network.tunnel DEBUG Received packet type 11 from 7c4ae3cd
+2026-02-20 15:44:17,778 network.tunnel DEBUG Received packet type 11 from 7c4ae3cd
+2026-02-20 15:44:37,780 network.tunnel DEBUG Received packet type 11 from 7c4ae3cd
+2026-02-20 15:44:57,786 network.tunnel DEBUG Received packet type 11 from 7c4ae3cd
+2026-02-20 15:44:59,019 aegiscrypt.client INFO GUI Command: Sending file /Users/harsh/Downloads/Aegis-Crypt/data/tmp_uploads/GitHubDesktop-x64.zip to e7a18ba8
+2026-02-20 15:45:01,968 network.tunnel DEBUG Received packet type 8 from 7c4ae3cd
+2026-02-20 15:45:05,094 aegiscrypt.client INFO GUI Command: Sending file /Users/harsh/Downloads/Aegis-Crypt/data/tmp_uploads/Loan_status_2007-2020Q3.csv to e7a18ba8
+2026-02-20 15:45:17,790 network.tunnel DEBUG Received packet type 11 from 7c4ae3cd
+2026-02-20 15:45:19,334 aegiscrypt.client INFO GUI Command: Sending file /Users/harsh/Downloads/Aegis-Crypt/data/tmp_uploads/Loan_status_2007-2020Q3.csv to e7a18ba8
+2026-02-20 15:45:19,337 aegiscrypt.client INFO GUI Command: Sending file /Users/harsh/Downloads/Aegis-Crypt/data/tmp_uploads/test.ipynb to e7a18ba8
+2026-02-20 15:45:19,390 network.tunnel DEBUG Received packet type 8 from 7c4ae3cd
+2026-02-20 15:45:37,797 network.tunnel DEBUG Received packet type 11 from 7c4ae3cd
+2026-02-20 15:46:11,761 network.tunnel DEBUG Received packet type 8 from 7c4ae3cd
+2026-02-20 15:46:11,839 network.tunnel DEBUG Received packet type 11 from 7c4ae3cd
+2026-02-20 15:46:31,843 network.tunnel DEBUG Received packet type 11 from 7c4ae3cd
+2026-02-20 15:46:44,562 network.tunnel DEBUG Received packet type 8 from 7c4ae3cd
+2026-02-20 15:46:52,670 network.tunnel DEBUG Received packet type 11 from 7c4ae3cd
+2026-02-20 15:55:45,447 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 15:55:45,500 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 15:55:45,516 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 15:55:45,519 blockchain.ledger INFO Loaded 9 blocks from data/blockchain_client2.db
+2026-02-20 15:55:45,519 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 15:55:45,527 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 15:55:45,527 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 15:55:45,527 network.tunnel INFO Client: Received server init from 95dc010050a14a2f...
+2026-02-20 15:55:45,528 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 15:55:45,528 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 15:55:45,528 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 15:55:45,528 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 15:55:45,529 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 15:55:45,529 network.tunnel DEBUG Client: Derived AES Key Hash: bf2f4f3a3ca12ea1...
+2026-02-20 15:55:45,530 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 15:55:45,532 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 15:55:45,532 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 15:55:45,536 network.tunnel DEBUG Received packet type 13 from 95dc0100
+2026-02-20 15:55:45,536 network.tunnel DEBUG Received packet type 9 from 95dc0100
+2026-02-20 15:55:57,411 network.tunnel DEBUG Received packet type 11 from 95dc0100
+2026-02-20 15:56:17,413 network.tunnel DEBUG Received packet type 11 from 95dc0100
+2026-02-20 15:56:37,417 network.tunnel DEBUG Received packet type 11 from 95dc0100
+2026-02-20 15:56:57,490 network.tunnel DEBUG Received packet type 11 from 95dc0100
+2026-02-20 15:57:17,492 network.tunnel DEBUG Received packet type 11 from 95dc0100
+2026-02-20 15:57:37,496 network.tunnel DEBUG Received packet type 11 from 95dc0100
+2026-02-20 15:57:57,500 network.tunnel DEBUG Received packet type 11 from 95dc0100
+2026-02-20 15:58:17,500 network.tunnel DEBUG Received packet type 11 from 95dc0100
+2026-02-20 15:58:37,499 network.tunnel DEBUG Received packet type 11 from 95dc0100
+2026-02-20 15:58:53,504 aegiscrypt.client INFO GUI Command: Sending file /Users/harsh/Downloads/Aegis-Crypt/data/tmp_uploads/aegiscrypt.zip to 6cd294f2
+2026-02-20 15:58:53,505 aegiscrypt.client INFO GUI Command: Sending file /Users/harsh/Downloads/Aegis-Crypt/data/tmp_uploads/College ID card.pdf to 6cd294f2
+2026-02-20 15:58:53,506 aegiscrypt.client INFO GUI Command: Sending file /Users/harsh/Downloads/Aegis-Crypt/data/tmp_uploads/GitHubDesktop-x64.zip to 6cd294f2
+2026-02-20 15:58:53,507 aegiscrypt.client INFO GUI Command: Sending file /Users/harsh/Downloads/Aegis-Crypt/data/tmp_uploads/Harshavardhan_Resume (1).pdf to 6cd294f2
+2026-02-20 15:58:53,520 network.tunnel DEBUG Received packet type 8 from 95dc0100
+2026-02-20 15:58:53,525 network.tunnel DEBUG Received packet type 8 from 95dc0100
+2026-02-20 15:58:53,538 network.tunnel DEBUG Received packet type 8 from 95dc0100
+2026-02-20 15:58:56,437 network.tunnel DEBUG Received packet type 8 from 95dc0100
+2026-02-20 15:58:57,504 network.tunnel DEBUG Received packet type 11 from 95dc0100
+2026-02-20 15:59:17,506 network.tunnel DEBUG Received packet type 11 from 95dc0100
+2026-02-20 15:59:37,509 network.tunnel DEBUG Received packet type 11 from 95dc0100
+2026-02-20 16:05:49,298 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 16:05:49,389 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 16:05:49,413 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 16:05:49,420 blockchain.ledger INFO Loaded 11 blocks from data/blockchain_client2.db
+2026-02-20 16:05:49,421 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 16:05:49,436 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 16:05:49,436 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 16:05:49,437 network.tunnel INFO Client: Received server init from 49caa507abbeae24...
+2026-02-20 16:05:49,437 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 16:05:49,437 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 16:05:49,438 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 16:05:49,439 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 16:05:49,440 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 16:05:49,441 network.tunnel DEBUG Client: Derived AES Key Hash: 2a43a0866cbda9b0...
+2026-02-20 16:05:49,441 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 16:05:49,445 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 16:05:49,446 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 16:05:49,455 network.tunnel DEBUG Received packet type 13 from 49caa507
+2026-02-20 16:05:49,456 network.tunnel DEBUG Received packet type 9 from 49caa507
+2026-02-20 16:05:59,044 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:06:19,044 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:06:39,045 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:06:59,047 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:07:07,681 network.tunnel DEBUG Received packet type 5 from 49caa507
+2026-02-20 16:07:07,686 network.messaging DEBUG Message RECEIVED persisted: c89a68c1
+2026-02-20 16:07:19,051 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:07:39,055 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:07:59,059 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:08:19,062 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:08:39,066 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:08:59,074 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:09:19,073 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:09:39,076 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:09:59,080 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:10:19,081 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:10:39,086 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:10:59,085 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:11:19,088 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:11:39,092 network.tunnel DEBUG Received packet type 11 from 49caa507
+2026-02-20 16:12:02,216 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 16:12:02,272 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 16:12:02,288 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 16:12:02,296 blockchain.ledger INFO Loaded 13 blocks from data/blockchain_client2.db
+2026-02-20 16:12:02,296 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 16:12:02,304 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 16:12:02,304 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 16:12:02,304 network.tunnel INFO Client: Received server init from 293580c9950aa5d1...
+2026-02-20 16:12:02,305 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 16:12:02,305 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 16:12:02,305 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 16:12:02,306 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 16:12:02,306 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 16:12:02,307 network.tunnel DEBUG Client: Derived AES Key Hash: 8989076286c9f52f...
+2026-02-20 16:12:02,307 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 16:12:02,309 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 16:12:02,309 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 16:12:02,314 network.tunnel DEBUG Received packet type 13 from 293580c9
+2026-02-20 16:12:02,315 network.tunnel DEBUG Received packet type 9 from 293580c9
+2026-02-20 16:12:14,952 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:12:34,955 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:12:54,958 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:13:14,961 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:13:34,966 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:13:54,968 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:14:14,970 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:14:34,973 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:14:35,252 network.tunnel DEBUG Received packet type 5 from 293580c9
+2026-02-20 16:14:35,255 network.messaging DEBUG Message RECEIVED persisted: 2c1ec23a
+2026-02-20 16:14:54,975 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:14:57,381 network.tunnel DEBUG Received packet type 6 from 293580c9
+2026-02-20 16:14:57,382 network.file_transfer INFO Incoming file: 23BDS1164_lab4.ipynb (211549 bytes) from 293580c9
+2026-02-20 16:14:57,385 network.tunnel DEBUG Received packet type 7 from 293580c9
+2026-02-20 16:14:57,387 network.file_transfer INFO File transfer SUCCESS: 23BDS1164_lab4.ipynb
+2026-02-20 16:15:14,977 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:15:34,980 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:15:54,981 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:16:14,984 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:16:34,987 network.tunnel DEBUG Received packet type 11 from 293580c9
+2026-02-20 16:17:16,406 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 16:17:16,481 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 16:17:16,504 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 16:17:16,510 blockchain.ledger INFO Loaded 15 blocks from data/blockchain_client2.db
+2026-02-20 16:17:16,511 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 16:17:16,522 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 16:17:16,523 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 16:17:16,524 network.tunnel INFO Client: Received server init from 79a19da21709ea7f...
+2026-02-20 16:17:16,525 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 16:17:16,525 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 16:17:16,525 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 16:17:16,527 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 16:17:16,527 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 16:17:16,528 network.tunnel DEBUG Client: Derived AES Key Hash: ae27bcae41b5b3d1...
+2026-02-20 16:17:16,529 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 16:17:16,532 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 16:17:16,532 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 16:17:16,538 network.tunnel DEBUG Received packet type 13 from 79a19da2
+2026-02-20 16:17:16,540 network.tunnel DEBUG Received packet type 9 from 79a19da2
+2026-02-20 16:17:25,984 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:17:45,988 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:18:05,993 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:18:26,002 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:18:46,012 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:19:06,020 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:19:26,024 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:19:46,028 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:20:06,031 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:20:26,035 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:20:46,040 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:21:06,045 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:21:26,047 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:21:46,049 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:22:06,061 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:22:26,057 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:22:44,916 network.tunnel DEBUG Received packet type 13 from 79a19da2
+2026-02-20 16:22:44,916 network.tunnel DEBUG Received packet type 9 from 79a19da2
+2026-02-20 16:22:44,924 network.tunnel DEBUG Received packet type 13 from 79a19da2
+2026-02-20 16:22:46,065 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:22:49,924 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 16:22:50,018 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 16:22:50,048 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 16:22:50,052 blockchain.ledger INFO Loaded 18 blocks from data/blockchain_client2.db
+2026-02-20 16:22:50,056 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 16:22:50,074 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 16:22:50,081 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 16:22:50,082 network.tunnel INFO Client: Received server init from 79a19da21709ea7f...
+2026-02-20 16:22:50,083 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 16:22:50,083 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 16:22:50,083 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 16:22:50,085 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 16:22:50,085 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 16:22:50,088 network.tunnel DEBUG Client: Derived AES Key Hash: 7863fc0f022656fb...
+2026-02-20 16:22:50,088 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 16:22:50,098 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 16:22:50,098 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 16:22:50,123 network.tunnel DEBUG Received packet type 13 from 79a19da2
+2026-02-20 16:22:50,123 network.tunnel DEBUG Received packet type 9 from 79a19da2
+2026-02-20 16:22:50,121 network.tunnel DEBUG Received packet type 13 from 79a19da2
+2026-02-20 16:22:50,137 network.tunnel DEBUG Received packet type 9 from 79a19da2
+2026-02-20 16:22:50,148 network.tunnel ERROR Error in receive loop for 79a19da2: UNIQUE constraint failed: blocks.block_index
+2026-02-20 16:22:50,151 network.tunnel DEBUG Received packet type 13 from 79a19da2
+2026-02-20 16:23:06,082 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:23:26,086 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:23:46,088 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:24:06,088 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:24:26,089 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:24:46,091 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:25:06,092 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:25:26,095 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:25:46,095 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:26:06,096 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:26:26,098 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:26:46,100 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:27:06,101 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:27:26,105 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:27:46,107 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:28:06,198 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:28:26,202 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:28:46,203 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:29:06,208 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:29:26,212 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:29:46,220 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:30:06,228 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:30:20,007 network.tunnel DEBUG Received packet type 5 from 79a19da2
+2026-02-20 16:30:20,014 network.messaging DEBUG Message RECEIVED persisted: d692d3db
+2026-02-20 16:30:26,232 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:30:46,235 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:31:06,235 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:31:26,235 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:31:46,237 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:32:06,241 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:32:26,244 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:32:46,246 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:33:06,249 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:33:26,250 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:33:46,252 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:34:06,255 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:34:26,257 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:34:46,262 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:35:06,263 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:35:26,263 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:35:46,264 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:36:06,268 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:36:26,271 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:36:46,273 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:37:06,277 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:37:26,278 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:37:46,281 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:38:06,280 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:38:26,284 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:38:46,285 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:39:06,287 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:39:26,289 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:39:46,292 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:40:06,296 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:40:26,300 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:40:46,303 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:41:06,305 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:41:26,306 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:41:46,308 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:42:06,312 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:42:26,315 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:42:46,319 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:43:06,321 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:43:26,322 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:43:46,322 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:44:06,324 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:44:26,328 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:44:46,332 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:45:06,333 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:45:26,336 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:45:46,338 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:46:06,344 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:46:26,347 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:46:46,352 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:47:06,354 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:47:26,358 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:47:46,361 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:48:06,364 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:48:26,368 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:48:46,370 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:49:06,374 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:49:26,378 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:49:46,380 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:50:06,383 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:50:26,387 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:50:46,388 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:51:06,391 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:51:26,392 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:51:46,396 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:52:06,400 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 16:52:26,401 network.tunnel DEBUG Received packet type 11 from 79a19da2
+2026-02-20 17:09:22,871 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 17:09:22,945 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 17:09:22,963 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 17:09:22,970 blockchain.ledger INFO Loaded 19 blocks from data/blockchain_client2.db
+2026-02-20 17:09:22,971 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 17:09:23,064 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 17:09:23,065 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 17:09:23,066 network.tunnel INFO Client: Received server init from a8fc1cd4885143d5...
+2026-02-20 17:09:23,066 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 17:09:23,066 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 17:09:23,067 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 17:09:23,068 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 17:09:23,069 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 17:09:23,088 network.tunnel DEBUG Client: Derived AES Key Hash: a61354725e29428b...
+2026-02-20 17:09:23,089 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 17:09:23,097 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 17:09:23,097 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 17:09:23,110 network.tunnel DEBUG Received packet type 13 from a8fc1cd4
+2026-02-20 17:09:23,112 network.tunnel DEBUG Received packet type 9 from a8fc1cd4
+2026-02-20 17:09:38,293 network.tunnel DEBUG Received packet type 11 from a8fc1cd4
+2026-02-20 17:09:58,298 network.tunnel DEBUG Received packet type 11 from a8fc1cd4
+2026-02-20 17:10:18,303 network.tunnel DEBUG Received packet type 11 from a8fc1cd4
+2026-02-20 17:10:38,306 network.tunnel DEBUG Received packet type 11 from a8fc1cd4
+2026-02-20 17:10:58,309 network.tunnel DEBUG Received packet type 11 from a8fc1cd4
+2026-02-20 17:11:18,215 network.tunnel DEBUG Received packet type 13 from a8fc1cd4
+2026-02-20 17:11:18,309 network.tunnel DEBUG Received packet type 11 from a8fc1cd4
+2026-02-20 17:11:20,741 network.tunnel DEBUG Received packet type 10 from a8fc1cd4
+2026-02-20 17:11:20,741 aegiscrypt.client INFO Control: 024b69636b65642062792061646d696e6973747261746f72
+2026-02-20 17:11:20,741 network.tunnel WARNING Connection to a8fc1cd4 lost: Socket closed after 0/4 bytes
+2026-02-20 17:12:15,326 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 17:12:15,390 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 17:12:15,411 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 17:12:15,417 blockchain.ledger INFO Loaded 21 blocks from data/blockchain_client2.db
+2026-02-20 17:12:15,417 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 17:12:15,429 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 17:12:15,430 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 17:12:15,430 network.tunnel INFO Client: Received server init from ca67fa8a6027a396...
+2026-02-20 17:12:15,431 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 17:12:15,431 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 17:12:15,431 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 17:12:15,432 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 17:12:15,432 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 17:12:15,433 network.tunnel DEBUG Client: Derived AES Key Hash: 38d59112e3b0a830...
+2026-02-20 17:12:15,433 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 17:12:15,435 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 17:12:15,435 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 17:12:15,443 network.tunnel DEBUG Received packet type 13 from ca67fa8a
+2026-02-20 17:12:15,443 network.tunnel DEBUG Received packet type 9 from ca67fa8a
+2026-02-20 17:12:25,893 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:12:45,896 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:12:57,795 aegiscrypt.client INFO GUI Command: Sending message to 0a6d35f7
+2026-02-20 17:12:57,800 network.messaging DEBUG Message SENT persisted: 758d6a7f
+2026-02-20 17:13:02,830 aegiscrypt.client INFO GUI Command: Sending message to 0a6d35f7
+2026-02-20 17:13:02,834 network.messaging DEBUG Message SENT persisted: 5e145a5c
+2026-02-20 17:13:05,898 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:13:15,908 aegiscrypt.client INFO GUI Command: Sending message to BROADCAS
+2026-02-20 17:13:15,912 network.messaging DEBUG Message SENT persisted: 62f1db9c
+2026-02-20 17:13:25,900 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:13:45,903 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:13:55,471 network.tunnel DEBUG Received packet type 6 from ca67fa8a
+2026-02-20 17:13:55,472 network.file_transfer INFO Incoming file: Aegis-Crypt.zip (732943 bytes) from ca67fa8a
+2026-02-20 17:13:55,481 network.tunnel DEBUG Received packet type 7 from ca67fa8a
+2026-02-20 17:13:55,490 network.file_transfer INFO File transfer SUCCESS: Aegis-Crypt.zip
+2026-02-20 17:14:05,905 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:14:25,905 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:14:45,910 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:15:05,912 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:15:25,914 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:15:45,916 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:16:05,917 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:16:25,919 network.tunnel DEBUG Received packet type 11 from ca67fa8a
+2026-02-20 17:25:34,434 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 17:25:34,634 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 17:25:34,706 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 17:25:34,718 blockchain.ledger INFO Loaded 23 blocks from data/blockchain_client2.db
+2026-02-20 17:25:34,721 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 17:25:34,738 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 17:25:34,738 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 17:25:34,739 network.tunnel INFO Client: Received server init from 16eb6cc9384c0811...
+2026-02-20 17:25:34,739 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 17:25:34,739 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 17:25:34,740 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 17:25:34,741 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 17:25:34,742 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 17:25:34,743 network.tunnel DEBUG Client: Derived AES Key Hash: 575592e963ae5438...
+2026-02-20 17:25:34,744 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 17:25:34,746 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 17:25:34,747 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 17:25:34,754 network.tunnel DEBUG Received packet type 13 from 16eb6cc9
+2026-02-20 17:25:34,755 network.tunnel DEBUG Received packet type 9 from 16eb6cc9
+2026-02-20 17:25:43,971 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:26:03,980 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:26:23,975 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:26:43,989 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:27:03,982 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:27:23,999 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:27:44,001 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:28:04,002 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:28:24,018 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:28:44,019 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:29:04,022 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:29:24,024 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:29:44,024 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:29:55,274 network.tunnel DEBUG Received packet type 13 from 16eb6cc9
+2026-02-20 17:29:55,275 network.tunnel DEBUG Received packet type 9 from 16eb6cc9
+2026-02-20 17:29:55,283 network.tunnel DEBUG Received packet type 13 from 16eb6cc9
+2026-02-20 17:30:00,396 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 17:30:00,459 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 17:30:00,475 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 17:30:00,479 blockchain.ledger INFO Loaded 26 blocks from data/blockchain_client2.db
+2026-02-20 17:30:00,479 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 17:30:00,489 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 17:30:00,490 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 17:30:00,490 network.tunnel INFO Client: Received server init from 16eb6cc9384c0811...
+2026-02-20 17:30:00,491 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 17:30:00,491 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 17:30:00,491 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 17:30:00,492 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 17:30:00,493 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 17:30:00,494 network.tunnel DEBUG Client: Derived AES Key Hash: f99bfaf2cab21965...
+2026-02-20 17:30:00,495 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 17:30:00,497 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 17:30:00,497 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 17:30:00,503 network.tunnel DEBUG Received packet type 13 from 16eb6cc9
+2026-02-20 17:30:00,503 network.tunnel DEBUG Received packet type 13 from 16eb6cc9
+2026-02-20 17:30:00,503 network.tunnel DEBUG Received packet type 9 from 16eb6cc9
+2026-02-20 17:30:00,504 network.tunnel DEBUG Received packet type 9 from 16eb6cc9
+2026-02-20 17:30:00,510 network.tunnel ERROR Error in receive loop for 16eb6cc9: UNIQUE constraint failed: blocks.block_index
+2026-02-20 17:30:00,511 network.tunnel DEBUG Received packet type 13 from 16eb6cc9
+2026-02-20 17:30:04,026 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:30:24,029 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:30:44,031 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:31:04,039 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:31:24,041 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:31:44,041 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:32:04,043 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:32:24,043 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:32:44,048 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:33:04,050 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:33:24,052 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:33:44,058 network.tunnel DEBUG Received packet type 11 from 16eb6cc9
+2026-02-20 17:34:02,481 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-02-20 17:34:02,534 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-02-20 17:34:02,550 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-02-20 17:34:02,556 blockchain.ledger INFO Loaded 27 blocks from data/blockchain_client2.db
+2026-02-20 17:34:02,556 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-02-20 17:34:02,565 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-02-20 17:34:02,566 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-02-20 17:34:02,566 network.tunnel INFO Client: Received server init from b211519a170c2562...
+2026-02-20 17:34:02,566 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-02-20 17:34:02,567 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-02-20 17:34:02,567 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-02-20 17:34:02,568 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-02-20 17:34:02,568 crypto.kem DEBUG Decapsulated: ss=32b
+2026-02-20 17:34:02,569 network.tunnel DEBUG Client: Derived AES Key Hash: ed8ddb8b64a38429...
+2026-02-20 17:34:02,569 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-02-20 17:34:02,571 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-02-20 17:34:02,571 network.tunnel INFO Client: Handshake COMPLETE
+2026-02-20 17:34:02,577 network.tunnel DEBUG Received packet type 13 from b211519a
+2026-02-20 17:34:02,578 network.tunnel DEBUG Received packet type 9 from b211519a
+2026-02-20 17:34:18,478 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:34:38,480 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:34:58,484 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:35:18,487 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:35:38,490 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:35:58,490 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:36:18,494 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:36:38,498 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:36:58,499 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:37:18,507 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:37:38,507 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:37:58,510 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:38:18,513 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:38:38,517 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:38:58,521 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:39:18,527 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:39:38,532 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:39:58,536 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:40:18,537 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:40:38,537 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:40:58,542 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:41:18,544 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:41:38,548 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:41:47,222 network.tunnel DEBUG Received packet type 6 from b211519a
+2026-02-20 17:41:47,224 network.file_transfer INFO Incoming file: windows necessary files for Aegis-Crypt.zip (132515551 bytes) from b211519a
+2026-02-20 17:41:47,241 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,247 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,252 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,255 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,260 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,269 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,280 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,285 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,290 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,293 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,295 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,299 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,303 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,305 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,311 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,314 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,317 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,320 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,323 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,329 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,331 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,334 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,339 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,343 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,345 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,348 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,351 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,354 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,356 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,360 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,363 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,366 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,371 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,375 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,378 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,381 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,383 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,386 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,389 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,392 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,395 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,398 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,400 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,405 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,410 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,413 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,415 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,419 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,421 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,424 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,426 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,429 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,432 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,435 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,444 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,446 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,448 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,450 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,455 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,458 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,461 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,466 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,474 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,476 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,478 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,480 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,482 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,487 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,492 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,495 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,498 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,500 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,507 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,511 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,514 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,519 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,523 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,526 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,530 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,536 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,540 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,542 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,544 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,546 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,549 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,554 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,563 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,566 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,569 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,573 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,577 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,580 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,582 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,586 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,589 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,591 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,597 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,600 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,604 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,608 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,611 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,614 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,617 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,622 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,625 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,627 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,630 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,633 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,637 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,640 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,643 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,645 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,647 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,649 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,653 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,655 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,657 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,660 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,664 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,667 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,672 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,674 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,677 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,679 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,681 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,686 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:47,688 network.tunnel DEBUG Received packet type 7 from b211519a
+2026-02-20 17:41:48,189 network.file_transfer INFO File transfer SUCCESS: windows necessary files for Aegis-Crypt.zip
+2026-02-20 17:41:58,554 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:42:18,557 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:42:38,558 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:42:58,562 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:43:18,563 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:43:33,355 aegiscrypt.client INFO GUI Command: Sending message to c9f36755
+2026-02-20 17:43:33,359 network.messaging DEBUG Message SENT persisted: c4810825
+2026-02-20 17:43:38,565 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:43:58,567 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:44:07,558 aegiscrypt.client INFO GUI Command: Sending file /Users/harsh/Downloads/Aegis-Crypt/data/tmp_uploads/IMG_0118.jpeg to c9f36755
+2026-02-20 17:44:07,613 network.tunnel DEBUG Received packet type 8 from b211519a
+2026-02-20 17:44:18,583 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:44:38,586 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:44:58,586 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:45:18,590 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:45:38,591 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:45:58,593 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:46:18,594 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:46:38,594 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:46:58,593 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:47:18,596 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:47:38,598 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:47:58,597 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:48:18,601 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:48:38,604 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:48:58,608 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:49:18,609 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:49:38,689 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:49:58,651 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:50:18,654 network.tunnel DEBUG Received packet type 11 from b211519a
+2026-02-20 17:50:37,484 network.tunnel WARNING Connection to b211519a lost: Socket closed after 0/4 bytes
+2026-03-21 08:39:53,478 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-03-21 08:39:53,528 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-21 08:39:53,543 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-21 08:39:53,548 blockchain.ledger INFO Loaded 29 blocks from data/blockchain_client2.db
+2026-03-21 08:39:53,548 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-03-21 08:39:53,556 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-03-21 08:39:53,557 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-03-21 08:39:53,557 network.tunnel INFO Client: Received server init from 98b19c633fd24c08...
+2026-03-21 08:39:53,558 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-03-21 08:39:53,558 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-03-21 08:39:53,558 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-03-21 08:39:53,558 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-03-21 08:39:53,559 crypto.kem DEBUG Decapsulated: ss=32b
+2026-03-21 08:39:53,560 network.tunnel DEBUG Client: Derived AES Key Hash: e23b67d761e43aaa...
+2026-03-21 08:39:53,560 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-03-21 08:39:53,561 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-03-21 08:39:53,561 network.tunnel INFO Client: Handshake COMPLETE
+2026-03-21 08:39:53,567 network.tunnel DEBUG Received packet type 13 from 98b19c63
+2026-03-21 08:39:53,568 network.tunnel DEBUG Received packet type 9 from 98b19c63
+2026-03-21 08:39:54,184 aegiscrypt.client INFO Client shutting down.
+2026-03-21 08:40:07,037 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-03-21 08:40:07,097 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-21 08:40:07,112 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-21 08:40:07,119 blockchain.ledger INFO Loaded 44 blocks from data/blockchain_client2.db
+2026-03-21 08:40:07,119 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-03-21 08:40:07,127 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-03-21 08:40:07,128 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-03-21 08:40:07,128 network.tunnel INFO Client: Received server init from 98b19c633fd24c08...
+2026-03-21 08:40:07,128 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-03-21 08:40:07,128 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-03-21 08:40:07,129 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-03-21 08:40:07,129 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-03-21 08:40:07,130 crypto.kem DEBUG Decapsulated: ss=32b
+2026-03-21 08:40:07,131 network.tunnel DEBUG Client: Derived AES Key Hash: 545e182704cc9576...
+2026-03-21 08:40:07,131 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-03-21 08:40:07,134 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-03-21 08:40:07,134 network.tunnel INFO Client: Handshake COMPLETE
+2026-03-21 08:40:07,143 network.tunnel DEBUG Received packet type 13 from 98b19c63
+2026-03-21 08:40:07,144 network.tunnel DEBUG Received packet type 9 from 98b19c63
+2026-03-21 08:40:24,355 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:40:44,356 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:41:04,356 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:41:24,363 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:41:44,365 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:42:04,368 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:42:24,371 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:42:44,374 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:43:04,377 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:43:24,378 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:43:44,380 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:44:04,382 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:44:24,384 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:44:44,386 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:45:04,390 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:45:24,392 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:45:44,394 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:46:04,396 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:46:24,398 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:46:44,400 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:47:04,404 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:47:24,412 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:47:44,415 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:48:04,424 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:48:24,428 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:48:44,437 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:49:04,443 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:49:24,452 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:49:44,459 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:50:04,467 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:50:24,469 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:50:44,474 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:51:04,481 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:51:24,487 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:51:44,494 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:52:04,503 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:52:24,510 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:52:44,513 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:53:04,520 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:53:24,527 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:53:44,533 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:54:04,540 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:54:24,546 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:54:44,550 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:55:04,559 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:55:24,566 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:55:44,569 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:56:04,577 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:56:24,584 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:56:44,590 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:57:04,596 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:57:21,018 network.tunnel DEBUG Received packet type 5 from 98b19c63
+2026-03-21 08:57:21,022 network.messaging DEBUG Message RECEIVED persisted: cdd0a9c2
+2026-03-21 08:57:21,023 network.tunnel DEBUG Received packet type 6 from 98b19c63
+2026-03-21 08:57:21,024 network.file_transfer INFO Incoming file: presentation_demo.txt (78 bytes) from 98b19c63
+2026-03-21 08:57:21,024 network.tunnel DEBUG Received packet type 7 from 98b19c63
+2026-03-21 08:57:21,025 network.file_transfer INFO File transfer SUCCESS: presentation_demo.txt
+2026-03-21 08:57:24,601 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:57:44,606 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:58:04,606 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:58:24,610 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:58:44,615 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:59:04,619 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:59:24,619 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 08:59:44,623 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 09:00:04,624 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 09:00:24,628 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 09:00:44,632 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 09:01:04,632 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 09:01:24,631 network.tunnel DEBUG Received packet type 11 from 98b19c63
+2026-03-21 09:01:31,739 network.tunnel WARNING Connection to 98b19c63 lost: Socket closed after 0/4 bytes
+2026-03-21 09:05:12,943 aegiscrypt.client INFO AegisCrypt Client starting...
+2026-03-21 09:05:12,993 oqs.oqs INFO liboqs-python faulthandler is disabled
+2026-03-21 09:05:13,007 crypto.kem INFO Using KEM algorithm: ML-KEM-768
+2026-03-21 09:05:13,013 blockchain.ledger INFO Loaded 46 blocks from data/blockchain_client2.db
+2026-03-21 09:05:13,013 aegiscrypt.client INFO Connecting to server 127.0.0.1:5555...
+2026-03-21 09:05:13,020 crypto.kem DEBUG Generated ML-KEM keypair: pk=1184b sk=2400b
+2026-03-21 09:05:13,020 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_INIT
+2026-03-21 09:05:13,021 network.tunnel INFO Client: Received server init from 6666e5867586dcb7...
+2026-03-21 09:05:13,021 crypto.kem DEBUG Encapsulated: ct=1088b ss=32b
+2026-03-21 09:05:13,021 network.tunnel DEBUG Client: Sending HANDSHAKE_INIT
+2026-03-21 09:05:13,021 network.tunnel DEBUG Client: Waiting for HANDSHAKE_ACK
+2026-03-21 09:05:13,022 network.tunnel DEBUG Client: Sending HANDSHAKE_KEM
+2026-03-21 09:05:13,022 crypto.kem DEBUG Decapsulated: ss=32b
+2026-03-21 09:05:13,024 network.tunnel DEBUG Client: Derived AES Key Hash: a274493879aaae7b...
+2026-03-21 09:05:13,024 network.tunnel DEBUG Client: Waiting for server HANDSHAKE_COMPLETE
+2026-03-21 09:05:13,025 network.tunnel DEBUG Client: Sending final HANDSHAKE_COMPLETE
+2026-03-21 09:05:13,025 network.tunnel INFO Client: Handshake COMPLETE
+2026-03-21 09:05:13,031 network.tunnel DEBUG Received packet type 13 from 6666e586
+2026-03-21 09:05:13,032 network.tunnel DEBUG Received packet type 9 from 6666e586
+2026-03-21 09:05:31,193 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:05:51,200 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:06:11,204 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:06:31,207 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:06:51,216 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:07:11,217 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:07:31,220 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:07:51,222 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:08:11,225 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:08:31,228 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:08:51,227 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:09:11,227 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:09:31,227 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:09:51,234 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:10:11,236 network.tunnel DEBUG Received packet type 11 from 6666e586
+2026-03-21 09:10:16,821 network.tunnel WARNING Connection to 6666e586 lost: Socket closed after 0/4 bytes
